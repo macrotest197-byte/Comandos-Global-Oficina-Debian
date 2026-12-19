@@ -1,0 +1,8 @@
+{
+  "name": "comandos-global-oficina",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node servidor/server.mjs"
+  }
+}

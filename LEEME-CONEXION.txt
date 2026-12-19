@@ -1,0 +1,55 @@
+COMANDOS GLOBAL OFICINA - GUIA RAPIDA
+
+EN PC CUENTAS (UNA SOLA VEZ)
+1. Copia esta carpeta completa a PC Cuentas. Instala Node.js 18 o superior.
+2. Si ya hay una ventana negra con el servidor anterior, vuelve a ella y presiona Ctrl+C.
+3. Haz clic derecho en Configurar-Firewall-PC-Cuentas.bat > Ejecutar como administrador. Acepta el aviso de Windows.
+4. Abre Iniciar-Servidor-PC-Cuentas.bat con doble clic y deja esa ventana abierta.
+5. En otra ventana, abre Preparar-Instaladores-Clientes.bat. Escribe la IPv4 de PC Cuentas que aparece en la ventana del servidor.
+6. Se crean cuatro carpetas en %LOCALAPPDATA%\ComandosGlobalOficina\paquetes-clientes.
+
+EN CADA PC OPERATIVA (UNA SOLA VEZ)
+1. Instala AutoHotkey v2 si esa PC todavia no lo tiene.
+2. Copia solo la carpeta que coincide con esa PC desde paquetes-clientes.
+3. Abre esa carpeta y ejecuta Instalar-Cliente.bat.
+4. Acepta los avisos de Windows. El instalador inicia el cliente y lo agrega al inicio de sesion.
+
+CARPETAS / EQUIPOS
+GOLDEN-1 = PC1
+GOLDEN-2 = PC2
+GOLDEN-3 = PC3 (incluye BetX en Brave y VIP en los otros navegadores)
+GOLDEN-4 = Golden PC4 (App Golden en Brave; Vivaldi se separa por sitio activo)
+
+NAVEGADORES DEDICADOS
+- App Golden: Brave en PC1, PC2 y PC4. En Vivaldi PC4 solo funciona en https://goldden.online/operador/.
+- Golden WhatsApp: en Vivaldi PC4 solo funciona en https://web.whatsapp.com/.
+- En otras páginas de Vivaldi PC4, ambos kioscos quedan inactivos.
+- BetXperience: Brave en PC3.
+- VIP: los demás navegadores de PC3.
+- Cada navegador reservado debe usarse solo con el kiosco indicado.
+
+IMPORTANTE: ya no existe una carpeta de instalacion VIP separada. VIP se descarga dentro del paquete GOLDEN-3.
+Si ves una carpeta VIP vieja en paquetes-clientes, es de una preparacion anterior; no la uses.
+
+ACTUALIZACION DE PC3 Y PC4
+- Vuelve a copiar el paquete GOLDEN-3 a PC3 y GOLDEN-4 a PC4, y ejecuta Instalar-Cliente.bat en ambas. Esto actualiza OfficeSync y cierra los paquetes que ya no corresponden a cada PC.
+
+DESPUES
+- Mantener Iniciar-Servidor-PC-Cuentas.bat abierto en PC Cuentas.
+- En el panel, revisar y guardar las rutas F1-F5 de cada equipo.
+- Confirmar en el panel que las PCs aparecen conectadas.
+- Probar los disparadores en un editor de texto antes de usarlos en una conversacion real.
+
+Cada carpeta contiene un token distinto. No intercambiar carpetas entre PCs ni compartirlas por un canal publico.
+
+CONFIGURAR VIVALDI EN PC4 (UNA SOLA VEZ)
+1. Ejecuta el paquete GOLDEN-4 actualizado. El instalador prepara el puente local y muestra la carpeta de la extension.
+2. En Vivaldi abre vivaldi://extensions y activa Modo desarrollador.
+3. Pulsa Cargar extension sin empaquetar y selecciona %LOCALAPPDATA%\Comandos Global Oficina\VivaldiUrlBridge\extension.
+4. Mantén esa carpeta en su lugar. La extensión consulta la pestaña activa y solo tiene permiso para goldden.online y web.whatsapp.com.
+5. Comprueba: goldden.online/operador activa App Golden (SendText); web.whatsapp.com activa Golden WhatsApp (SendTextWithDelay); otras páginas no activan esos comandos.
+
+
+ATAJOS EN PC4 / VIVALDI
+- Ctrl+D y Ctrl+4 usan Pegar y Confirmar en las páginas de bo.casinoenvivo.club y www.agentesbet.net, incluidas sus subrutas.
+- En Vivaldi, Ctrl+D/4 fuera de esas páginas conserva el comportamiento de las macros del kiosco que corresponda.
